@@ -188,6 +188,7 @@ The complete list of exercises is maintained below.
 | 086 | 2026-11-07 | Find Equilibrium Index                            | Easy       | [solution.py](086_equilibrium_index/solution.py)                                                               |
 | 087 | 2026-11-18 | Convert 2D Index to 1D Index                      | Easy       | [solution.py](087_2d_to_1d_index/solution.py)                                                                  |
 | 088 | 2026-11-21 | Prefix Sum (First N Elements)                     | Easy       | [solution.py](088_prefix_sum/solution.py)                                                                      |
+| 089 | 2026-11-30 | Find K-th Largest Element                         | Easy       | [solution.py](089_kth_largest/solution.py)                                                                     |
 ---
 
 ## Repository Philosophy
