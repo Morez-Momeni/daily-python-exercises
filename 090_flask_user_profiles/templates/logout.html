@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block title %}Logout{% endblock %}
+
+{% block content %}
+
+<div class="card message-card">
+
+    <div class="logout-icon">↗</div>
+
+    <span class="badge">AUTHENTICATION</span>
+
+    <h1>See you again!</h1>
+
+    <p class="description">
+        You have successfully logged out.
+    </p>
+
+    <div class="user-highlight">
+        {{ person }}
+    </div>
+
+    <a href="/users" class="button">
+        Back to Users
+    </a>
+
+</div>
+
+{% endblock %}

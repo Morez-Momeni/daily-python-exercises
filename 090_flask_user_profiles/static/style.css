@@ -1,0 +1,262 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --background: #0c0f0e;
+    --surface: #141917;
+    --border: #252e29;
+
+    --primary: #a3e6b5;
+    --text: #e8eee9;
+    --muted: #85918a;
+
+    --success: #8ee6a7;
+    --danger: #ed8c8c;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--background);
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+}
+
+/* Navbar */
+
+.navbar {
+    height: 75px;
+    padding: 0 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border);
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 800;
+    color: var(--text);
+    text-decoration: none;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: var(--primary);
+}
+
+.nav-links a {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.nav-links a:hover {
+    color: var(--primary);
+}
+
+/* Main */
+
+.container {
+    width: 90%;
+    max-width: 650px;
+    margin: auto;
+    padding: 70px 0;
+}
+
+/* Card */
+
+.card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 35px;
+}
+
+/* Headers */
+
+.page-header {
+    margin-bottom: 30px;
+}
+
+h1 {
+    font-size: 30px;
+    margin: 15px 0;
+    letter-spacing: -1px;
+}
+
+.description,
+.page-header p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* Badge */
+
+.badge {
+    display: inline-block;
+    color: var(--primary);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+/* Profile */
+
+.profile-card {
+    text-align: center;
+}
+
+.avatar {
+    width: 75px;
+    height: 75px;
+    background: #203b2a;
+    color: var(--primary);
+    border-radius: 50%;
+    margin: 0 auto 25px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.info-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 18px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 13px;
+}
+
+.info-row:first-of-type {
+    margin-top: 30px;
+}
+
+.info-row span {
+    color: var(--muted);
+}
+
+/* Status */
+
+.online {
+    color: var(--success);
+    font-weight: 600;
+}
+
+.offline {
+    color: var(--danger);
+    font-weight: 600;
+}
+
+/* Users */
+
+.table-header,
+.user-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr 0.7fr;
+    align-items: center;
+    padding: 17px 0;
+    font-size: 13px;
+    border-bottom: 1px solid var(--border);
+}
+
+.table-header {
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.user-row:last-child {
+    border-bottom: none;
+}
+
+.total-users {
+    margin-top: 20px;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* Messages */
+
+.message-card {
+    text-align: center;
+}
+
+.success-icon,
+.logout-icon {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 25px;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 28px;
+}
+
+.success-icon {
+    color: var(--success);
+    background: #203b2a;
+}
+
+.logout-icon {
+    color: var(--primary);
+    background: #203b2a;
+}
+
+.user-highlight {
+    background: #1c2720;
+    color: var(--primary);
+    padding: 15px;
+    border-radius: 8px;
+    margin: 25px 0;
+    font-weight: 600;
+}
+
+/* Button */
+
+.button {
+    display: inline-block;
+    padding: 13px 25px;
+    background: var(--primary);
+    color: #102017;
+
+    border-radius: 8px;
+    text-decoration: none;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    transition: 0.2s;
+}
+
+.button:hover {
+    background: #c1f3ce;
+    transform: translateY(-2px);
+}
+
+/* Footer */
+
+footer {
+    padding: 25px;
+    text-align: center;
+    color: var(--muted);
+    font-size: 10px;
+    letter-spacing: 2px;
+    border-top: 1px solid var(--border);
+}

@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+
+{% block title %}User Profile{% endblock %}
+
+{% block content %}
+
+<div class="card profile-card">
+
+    <div class="avatar">
+        {{ user.name[0] }}
+    </div>
+
+    <span class="badge">USER PROFILE</span>
+
+    <h1>{{ user.name }} {{ user.lastname }}</h1>
+
+    <p class="description">
+        Welcome to your personal profile.
+    </p>
+
+    <div class="info-row">
+        <span>Username</span>
+        <strong>{{ user.name }}</strong>
+    </div>
+
+    <div class="info-row">
+        <span>Last Name</span>
+        <strong>{{ user.lastname }}</strong>
+    </div>
+
+    <div class="info-row">
+        <span>Status</span>
+        <strong class="{{ 'online' if user.status else 'offline' }}">
+            {{ 'Online' if user.status else 'Offline' }}
+        </strong>
+    </div>
+
+</div>
+
+{% endblock %}

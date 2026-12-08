@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+
+{% block title %}All Users{% endblock %}
+
+{% block content %}
+
+<div class="page-header">
+    <span class="badge">DATABASE</span>
+    <h1>All Users</h1>
+    <p>Manage and view registered users.</p>
+</div>
+
+<div class="card">
+
+    <div class="table-header">
+        <span>Name</span>
+        <span>Last Name</span>
+        <span>Status</span>
+    </div>
+
+    {% for user in users %}
+
+    <div class="user-row">
+
+        <span>{{ user.name }}</span>
+
+        <span>{{ user.lastname }}</span>
+
+        <span class="{{ 'online' if user.status else 'offline' }}">
+            {{ 'Online' if user.status else 'Offline' }}
+        </span>
+
+    </div>
+
+    {% endfor %}
+
+</div>
+
+<div class="total-users">
+    Total users: {{ users|length }}
+</div>
+
+{% endblock %}
